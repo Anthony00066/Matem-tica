@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área de un Triángulo</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: #333;
+    }
+
+ 
+    header {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 2rem;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-top: 1rem;
+    }
+
+    p {
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    .formula {
+      background: #f1f2f6;
+      padding: 1rem;
+      border-left: 6px solid #3498db;
+      border-radius: 10px;
+      margin: 1rem 0;
+      font-size: 1.2rem;
+      text-align: center;
+    }
+
+    .ejemplo, .teorema {
+      background: #f9fbfd;
+      border: 2px solid #74b9ff;
+      padding: 1rem;
+      border-radius: 12px;
+      margin: 1.5rem 0;
+    }
+
+    .navegacion {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 2rem;
+    }
+
+    .navegacion a {
+      background: #3498db;
+      color: white;
+      padding: 0.7rem 1.5rem;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .navegacion a:hover {
+      background: #2980b9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #2c3e50;
+      color: white;
+      margin-top: 2rem;
+      border-top: 3px solid #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <header>Área de un Triángulo</header>
+
+  <main>
+    <h2>Introducción</h2>
+    <p>
+      El área de un triángulo se puede calcular de varias formas. Una de las más útiles
+      en trigonometría es cuando se conocen <b>dos lados</b> del triángulo y el <b>ángulo comprendido</b>.
+      En este caso, podemos aplicar una fórmula que utiliza el seno del ángulo.
+    </p>
+
+    <h2>Fórmula trigonométrica</h2>
+    <p>Si un triángulo tiene lados <i>a</i> y <i>b</i>, y el ángulo comprendido entre ellos es <i>C</i>, entonces:</p>
+
+    <div class="formula">
+      Área = (1/2) × a × b × sen(C)
+    </div>
+
+    <h2>Teorema</h2>
+    <div class="teorema">
+      <p>
+        En todo triángulo, el área puede calcularse multiplicando dos lados y el seno del ángulo que
+        los une, dividido entre dos.  
+        <br><br>
+        <b>Fórmula general:</b>  
+        Área = (1/2) × lado₁ × lado₂ × sen(ángulo entre ellos).
+      </p>
+    </div>
+
+    <h2>Ejemplo</h2>
+    <div class="ejemplo">
+      <p>
+        Calcular el área de un triángulo con lados <b>a = 5</b>, <b>b = 7</b> y un ángulo comprendido de <b>40°</b>.
+      </p>
+      <p>
+        Sustituyendo en la fórmula:
+        <br><br>
+        Área = (1/2)(5)(7)sen(40°)  
+        Área ≈ (17.5)(0.6428)  
+        Área ≈ <b>11.25 unidades²</b>
+      </p>
+    </div>
+
+    <h2>Importancia</h2>
+    <p>
+      Esta fórmula es muy útil porque no siempre se puede usar la base y la altura directamente.
+      Con el uso de razones trigonométricas, podemos calcular áreas en triángulos inclinados o
+      cuando no conocemos la altura.
+    </p>
+
+    <!-- Botón de navegación -->
+    <div class="navegacion">
+      <a href="index2.html">Página Principal➡️</a>
+    </div>
+  </main>
+
+  <footer>
+    Matemáticas | 1°"N" DSW
+  </footer>
+</body>
+</html>

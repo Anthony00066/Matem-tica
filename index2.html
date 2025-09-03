@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teorema del Área de un Triángulo</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #2d3436;
+    }
+
+    header {
+      background: #d63031;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 2rem;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    nav {
+      text-align: center;
+      padding: 1rem;
+      background: #ff7675;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      color: #d63031;
+    }
+
+    .teorema {
+      background: #ffeaa7;
+      padding: 1rem;
+      border-left: 6px solid #e17055;
+      border-radius: 10px;
+      margin: 1rem 0;
+      font-size: 1.1rem;
+    }
+
+    .imagen {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+
+    .imagen svg {
+      max-width: 300px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #d63031;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>Teorema del Área de un Triángulo</header>
+
+  <nav>
+    <a href="index.html">Introducción</a>
+    <a href="index3.html">Teorema</a>
+    <a href="index4.html">Ejemplos</a>
+    <a href="index5.html">Problemas</a>
+  </nav>
+
+  <main>
+    <h2>Enunciado del Teorema</h2>
+    <div class="teorema">
+      El área de un triángulo puede calcularse multiplicando dos de sus lados y el 
+      seno del ángulo comprendido, y dividiendo entre dos.  
+      <br><br>
+      Fórmula:  
+      <b>Área = (1/2) × a × b × sen(C)</b>
+    </div>
+
+    <h2>Demostración gráfica</h2>
+    <p>
+      Consideremos un triángulo con lados <i>a</i> y <i>b</i>, y el ángulo comprendido <i>C</i>.  
+      Si trazamos la altura desde el vértice opuesto, esta se puede expresar con funciones
+      trigonométricas, llegando a la fórmula general.
+    </p>
+
+    <div class="imagen">
+      <!-- Dibujamos un triángulo simple en SVG -->
+      <svg viewBox="0 0 200 150">
+        <polygon points="20,130 180,130 100,30" 
+          fill="#fab1a0" stroke="#d63031" stroke-width="3"/>
+        <text x="15" y="140" font-size="14">A</text>
+        <text x="185" y="140" font-size="14">B</text>
+        <text x="95" y="25" font-size="14">C</text>
+      </svg>
+      <p><i>Triángulo con lados a, b y ángulo C</i></p>
+    </div>
+  </main>
+
+  <footer>
+    Matemáticas | 1°"N" DSW
+
+  </footer>
+</body>
+</html>
